@@ -1,0 +1,14 @@
+dataset,categoria,img_auroc_aluna,px_auroc_aluna,au_pro_aluna
+visa,candle,64.94,86.7,65.41
+visa,capsules,29.97,73.38,41.63
+visa,cashew,59.36,91.63,74.28
+visa,chewinggum,47.5,82.51,35.42
+visa,fryum,78.59,93.16,79.92
+visa,macaroni1,86.81,96.86,90.86
+visa,macaroni2,58.44,94.25,80.02
+visa,pcb1,85.36,95.97,49.37
+visa,pcb2,50.76,87.36,61.1
+visa,pcb3,41.32,23.15,0.23
+visa,pcb4,72.91,81.87,42.14
+visa,pipe_fryum,73.05,94.94,84.44
+visa,MEDIA,62.42,83.48,58.74

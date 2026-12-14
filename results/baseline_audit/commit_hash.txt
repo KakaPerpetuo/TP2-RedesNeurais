@@ -1,0 +1,2 @@
+Repositorio: https://github.com/dammsi/AnomalyDINO.git
+Commit: dd35b0f1f6ff6146d196fe4efd3457a58ebcb1e0

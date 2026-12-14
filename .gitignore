@@ -1,0 +1,16 @@
+# Dados e pesos pesados (ficam apenas no Drive/VM)
+data/
+*.zip
+*.pth
+*.pt
+*.ckpt
+*.npy
+
+# Evita que o git trate o repo clonado dentro de baselines/ como submódulo vazio
+baselines/*/.git
+
+# Ambientes e caches
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
