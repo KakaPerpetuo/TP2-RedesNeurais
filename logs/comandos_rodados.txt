@@ -1,0 +1,3 @@
+[2026-12-14T19:19:56.210378] cwd=/content/drive/MyDrive/bcc406_tp2/baselines/AnomalyDINO
+python run_anomalydino.py --dataset VisA_TP2 --data_root /content/visa_mvtec --model_name dinov2_vits14 --resolution 448 --shots 16 --num_seeds 1 --preprocess agnostic --eval_clf --no-eval_segm --no-save_examples --tag visa_12cats
+
